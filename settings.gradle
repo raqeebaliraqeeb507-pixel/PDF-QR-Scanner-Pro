@@ -11,7 +11,6 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         maven { url "https://jitpack.io" }
-        maven { url "https://maven.start.io/artifactory/libs-release-local" }
     }
 }
 rootProject.name = "PDF-QR-Scanner-Pro"
